@@ -2,7 +2,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f6ef;color:#172b30;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main,header{max-width:1030px;margin:auto;padding:0 24px}header,.row,nav,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.line{justify-content:space-between}header{padding-block:22px;margin-bottom:18px;border-bottom:1px solid #d8ddd5}button,input{font:inherit;color:inherit;border:1px solid #d5dbd4;border-radius:12px;padding:10px 15px;background:white}button{font-weight:550;cursor:pointer;transition:background .15s,transform .15s}button:hover:enabled{background:#e7ede4;transform:translateY(-1px)}button:disabled{cursor:default}nav button,.plain,.brand{border:none;background:none}nav button{font-size:15px;padding:9px 16px;color:#546565}nav .on,.dark{background:#19383b;color:white}.dark:hover:enabled,nav .on:hover:enabled{background:#32575a}.brand{display:flex;gap:10px;align-items:center;font-size:23px;letter-spacing:-1px;padding:0;font-weight:750}.brand b{background:#ff693c;border-radius:50%;width:37px;height:37px;line-height:34px;font:italic bold 28px Georgia;color:#172b30}main{padding-bottom:70px}.hero{position:relative;isolation:isolate;overflow:hidden;background:#143539;color:#fffef3;border-radius:26px;padding:38px 42px}.art{position:absolute;right:0;top:0;height:100%;width:46%;z-index:-1}h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,5vw,54px);line-height:1.08;letter-spacing:-.045em;margin:14px 0}h2{font-size:26px;line-height:1.24;letter-spacing:-.65px}h3{font-size:19px;letter-spacing:-.3px}.hero p{color:#cae1da;font-size:17px;margin-bottom:26px}.tag,small{font-size:13px;font-weight:600;color:#576b6b}.tag{text-transform:uppercase;font-size:12px;letter-spacing:1.6px}.hero .tag{color:#bdefb3}.cta{border:0;background:#ff784d;color:#132b2c;padding:14px 23px;font-weight:700}.cta:hover:enabled{background:#ff946f}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 30px}.card,.tile,details{border:1px solid #dde2d9;background:#fff;border-radius:18px;padding:22px;text-align:left}.tile{display:flex;flex-direction:column;align-items:stretch;gap:8px}.tile strong{font-size:29px;letter-spacing:-1px}.tile small{font-weight:450;font-size:14px}.tile span{font-size:17px}.arrow{float:right;color:#798a83}.meter{height:7px;background:#edf0e9;border-radius:8px;overflow:hidden}.meter div{background:#519678;height:100%;border-radius:8px}.section{margin:30px 0 16px}.muted,footer{color:#586b69;font-size:14px}.topic{display:grid;grid-template-columns:40px 1fr 130px 55px 15px;gap:14px;align-items:center;width:100%;padding:17px;text-align:left;border:0;border-bottom:1px solid #e4e7df;border-radius:0}.topic small{text-align:right}.num{font:600 14px ui-monospace,monospace;color:#487365}.list{border-radius:17px;overflow:hidden}.study{max-width:760px;margin:auto}.card{padding:30px;margin:18px 0}.card h2{margin:16px 0 24px}.choice{display:flex;align-items:center;gap:14px;margin:10px 0;width:100%;text-align:left;padding:15px;font-weight:500}.choice b{padding:4px 10px;border-radius:8px;background:#f1f3ed;font-size:14px}.yes{border-color:#58a17e;background:#e6f6eb}.no{border-color:#ec866d;background:#fff0e9}.note{border-radius:14px;padding:18px;background:#f4f6ee;margin:18px 0}.note p,details p{margin-top:9px}.note strong,details strong{color:#225e4c}.note svg,details svg{display:block;max-width:400px;margin:15px auto 0;width:100%}details{margin:8px 0;padding:15px}summary{cursor:pointer;font-weight:550}summary small{margin-right:10px}input[type=search]{width:100%;margin-top:15px}input[type=date]{padding:7px 10px;font-size:14px}footer{margin-top:26px}#warning{color:#a43312;text-align:center}button,summary,p,h2{overflow-wrap:anywhere}
 @media(max-width:730px){main,header{padding-inline:15px}header{padding-block:14px;gap:10px}nav{gap:1px}nav button{padding:8px;font-size:14px}.hero{padding:26px 21px}.art{opacity:.45;width:48%;right:-13%;top:-20%}.hero p{font-size:15px;max-width:75%}.grid{grid-template-columns:1fr 1fr;gap:9px}.tile:first-child{grid-column:1/-1}.tile{padding:15px;gap:5px}.tile span{font-size:15px}.topic{grid-template-columns:26px 1fr 41px 10px;font-size:14px;gap:6px;padding:14px 10px}.topic .meter{display:none}.card{padding:18px}h2{font-size:22px}.choice{padding:12px;gap:9px}.brand{font-size:20px}.row{gap:7px}.section{margin-top:22px}}
-</style>
+textarea{display:block;width:100%;resize:vertical;min-height:112px;font:inherit;color:inherit;border:1px solid #a6bcb4;border-radius:14px;background:#fcfdf9;padding:14px;margin:8px 0}textarea:focus{outline:3px solid #96c6ad;outline-offset:1px}textarea:read-only{background:#f3f5ef}#oralForm .row[hidden]{display:none}.help,.privacy,#feedback .muted{margin:12px 0}.verdict{padding:18px;border-radius:14px;background:#fff4da;margin:16px 0}.verdict.match{background:#e3f6ea}.verdict.error{background:#ffebe3}.verdict ul{padding-left:21px;margin:4px 0}.verdict h4,.verdict p{margin:10px 0 3px}.verdict .muted{font-size:13px}#feedback details{border-radius:12px}#feedback .note{overflow-wrap:anywhere}</style>
 <header><button class=brand onclick="home()"><b>φ</b>Физика</button><nav><button onclick="home()">Сегодня</button><button onclick="catalog()">Вопросы</button><button onclick="plan()">План</button></nav></header>
 <div id=warning></div><main id=app></main>
 <script>
@@ -32,7 +32,7 @@ function home(){
  show(`<section class=hero>${art}<div class=tag>Подготовка к экзамену</div><h1>${!batch.length?'План выполнен':n?'Продолжим?':'Первая тренировка'}</h1><p>${batch.length?'Новых - '+add.length+' · Повторить - '+due.length+(due.length>10||add.length>10?'<br>В этом занятии - '+batch.length:''):'На сегодня всё. Можно потренироваться устно.'}</p><button class=cta onclick="${batch.length?'start(daily().batch)':'ticket()'}">${batch.length?'Начать занятие':'Взять билет'}　→</button></section>
  <div class=grid><button class=tile onclick="catalog()"><span>Пройдено <i class=arrow>↗</i></span><strong>${n} <small>из 105</small></strong>${meter(n,105)}</button>
  <button class=tile onclick="errors()"><span>Ошибки <i class=arrow>↗</i></span><strong>${m}</strong><small>${m?'Разобрать ещё раз':'Пока без ошибок'}</small></button>
- <button class=tile onclick="ticket()"><span>Устный билет <i class=arrow>↗</i></span><strong>3 <small>вопроса</small></strong><small>Без вариантов ответа</small></button></div>
+ <button class=tile onclick="ticket()"><span>Устный билет <i class=arrow>↗</i></span><strong>3 <small>вопроса</small></strong><small>С проверкой ответа</small></button></div>
  <div class="section line"><h2>Темы экзамена</h2><button onclick="plan()">${state.exam?'Экзамен '+state.exam.split('-').reverse().join('.'):'Указать дату экзамена'}</button></div>
  <div class=list>${topics.map((t,j)=>{let a=group(j),k=a.filter(rec).length;return `<button class=topic onclick="topic(${j})"><span class=num>${String(j+1).padStart(2,'0')}</span>${t}${meter(k,a.length)}<small>${k} / ${a.length}</small><span>›</span></button>`}).join('')}</div><footer>Прогресс хранится в этом браузере на устройстве. Для продолжения открывай тот же файл.</footer>`,0)
 }
@@ -51,11 +51,11 @@ function graph(i){
  90:['T','p','<path d="M36 155Q94 152 136 117L107 22M136 117Q230 108 292 34"/><circle cx="136" cy="117" r="4"/><circle cx="292" cy="34" r="4"/><text x="49" y="79">Лёд</text><text x="151" y="65">Вода</text><text x="250" y="137">Пар</text><text x="89" y="134">Тройная</text><text x="211" y="24">Критическая</text>'],
  93:['V','p','<path d="M59 28Q64 104 97 104H222Q259 133 332 143"/><path stroke="#28796c" d="M76 18C109 78 180 36 242 79Q282 106 335 113"/><text x="173" y="40">T &gt; Tк</text><text x="113" y="94">T &lt; Tк</text><text x="99" y="124">Жидкость + пар</text>'],
  98:['v','F(v)',`<polyline points="${Array.from({length:151},(_,j)=>[36+j*2,158-125*(j/42)**2*Math.exp(1-(j/42)**2)].join(',')).join(' ')}"/><path stroke-dasharray="4 4" d="M120 33V158"/><text x="132" y="33">v = √(2kᵦT/m)</text>`]
- }[i]
+ }[i+1]
  if(!g)return ''
  return `<svg viewBox="0 0 370 190" role=img aria-label="Схематический график"><style>svg.plot text{font:14px sans-serif;stroke:none;fill:#163c38}</style><g fill="none" stroke="#d65730" stroke-width="2.4">${i===57?'':'<path stroke="#657e78" stroke-width="1.4" d="M36 16V158H344"/>'}${g[2]}<text x="346" y="${i===57?90:175}">${g[0]}</text><text x="${i===57?170:4}" y="20">${g[1]}</text></g></svg>`.replace('<svg ','<svg class="plot" ')
 }
-function solution(i){return `<strong>${bank[i][2]}</strong><p>${bank[i][5]}</p>${graph(i)}${i===71?'<p><a href="https://david-a-lavis.sites.er.kcl.ac.uk/papers/2005%20Lavis.pdf#page=9" target="_blank" rel="noopener">О постулате равновесия (PDF)</a></p>':''}`}
+function solution(i){return `<strong>${bank[i][2]}</strong><p>${bank[i][5]}</p>${graph(i)}${i===70?'<p><a href="https://david-a-lavis.sites.er.kcl.ac.uk/papers/2005%20Lavis.pdf#page=9" target="_blank" rel="noopener">О постулате равновесия (PDF)</a></p>':''}`}
 function detail(i){return `<details><summary><small>№ ${i+1} ${!rec(i)?'':rec(i).level?'✓':'↻'}</small>${bank[i][1]}</summary><div class=note>${solution(i)}</div><button onclick="start([${i}],true)">Ответить устно</button></details>`}
 function catalog(){
  show('<div class=study><div class=line><h2>Все вопросы</h2><button onclick="start(shuffle(all).slice(0,10))">Случайные 10</button></div><input type=search placeholder="Найти вопрос, тему или формулу" oninput="filterList(this.value)"><div id=results></div></div>',1);filterList('')
@@ -66,9 +66,124 @@ function ask(){
  locked=false
  if(pos===queue.length){show(`<div class="study card"><div class=tag>Занятие завершено</div><h1>${correct} из ${pos}</h1><p>${wrong.length?'Попробуй объяснить сложные места своими словами.':'Все ответы верные. Проверь себя без подсказок в новом билете.'}</p><br><div class=row>${wrong.length?'<button class=cta onclick="start(wrong,oral)">Повторить ошибки</button>':'<button class=cta onclick="ticket()">Новый билет</button>'}<button onclick="home()">На главную</button></div>${wrong.map(detail).join('')}</div>`);return}
  let i=queue[pos],q=bank[i];order=shuffle([2,3,4])
- show(`<div class=study><div class=line><button class=plain onclick="home()">← Завершить</button><small>${oral?'Устно':'Тест'} · ${pos+1} из ${queue.length}</small></div>${meter(pos,queue.length)}<div class=card><div class=tag>№ ${i+1} · ${topics[q[0]]}</div><h2>${q[1]}</h2>${oral?'<p>Ответь вслух. Если нужна формула или рисунок, воспроизведи их по памяти.</p><br><button class=dark onclick="reveal(this)">Показать ответ</button>':order.map((j,k)=>`<button class=choice onclick="check(${j})"><b>${'АБВ'[k]}</b>${q[j]}</button>`).join('')}<div id=feedback aria-live=polite></div></div></div>`)
+ show(`<div class=study><div class=line><button class=plain onclick="home()">← Завершить</button><small>${oral?'Устно':'Тест'} · ${pos+1} из ${queue.length}</small></div>${meter(pos,queue.length)}<div class=card><div class=tag>№ ${i+1} · ${topics[q[0]]}</div><h2>${q[1]}</h2>${oral?oralForm(i):order.map((j,k)=>`<button class=choice onclick="check(${j})"><b>${'АБВ'[k]}</b>${q[j]}</button>`).join('')}<div id=feedback aria-live=polite></div></div></div>`)
 }
-function reveal(b){b.hidden=true;let f=document.querySelector('#feedback');f.innerHTML=`<div class=note>${solution(queue[pos])}</div><div class=row><button onclick="check(0)">Нужно повторить</button><button class=dark onclick="check(2)">Знал ответ</button></div>`;f.scrollIntoView({block:'nearest'})}
+const criteria=["Общие законы природы:закон|закономер;Движение или взаимодействие материи:движ|взаимод|матери|энерг;Применимость к разным объектам:общ|универс|фундамент|разн", "Метр:^м$|метр;Килограмм:^кг$|килограмм;Секунда:^с$|секунд;Ампер:^а$|ампер;Кельвин:^к$|кельвин;Моль:мол;Кандела:кандел|кд", "Степень массы 1/2:m(1/2|0[.,]5);Степень длины 3/2:l(3/2|1[.,]5);Время в знаменателе:t-1|/t", "Естественные масштабы:естествен|масштаб|единиц;Постоянная Планка:планк|hbar|ℏ;Скорость света:свет|^c$;Гравитационная постоянная:гравитац|^g$", "Произведение степеней:степен|l[aα]m|m[aβ]l;Длина:длин|l[a-zαβγ];Масса:масс|m[a-zαβγ];Время:врем|t[a-zαβγ]", "Выражение через другие размерности:через|выраз|комбинац;Критерий независимости:нельзя|невозмож|невыраз|не выраж|не завис|независ", "Безразмерные группы:безразмер;Число групп n − r:n-[rk]|разност|минус;Ранг матрицы:ранг|независим.*размер", "Корень из h/g:sqrth/g|sqrth/sqrtg|корн.*высот;Неизвестный коэффициент:констант|коэффициент|эксперим|csqrt;Группа t√(g/h):tsqrtg/h|gt2/h|t2g/h|пи.груп|безразмер", "Положение тела:положен|координат|радиус.вектор|где наход|закон движ;Зависимость от времени:врем|момент|rt$", "Вектор:вектор|отрезок;От начала отсчёта:из начал|от начал|соединя.*начал;К заданной точке:точк|тел|объект", "Производная радиус-вектора:dr/dt|r'|производн.*(радиус|координат|положен|перемещ)|перемещ.*времен;Касательная:касательн;По ходу движения:сторон|ходу|направлен.*движ", "Угол за единицу времени:dφ/dt|dфи/dt|производн.*угл|угол.*врем;Вдоль оси:оси|ось|перпендикуляр;Правило правой руки:правой|буравчик|винта", "Нормальное меняет направление:нормальн.{0,42}направлен|центру крив|v2/r;Касательное меняет модуль:тангенц.{0,42}(модул|величин)|касательн.{0,40}модул|dv/dt", "Две перпендикулярные составляющие:нормал.*танген|танген.*нормал|перпендик|an2|aн2;Корень из суммы квадратов:пифагор|корень.*сумм|sqrt.*2\\+.*2", "Локальная окружность:окружн|соприкасающ;Приближение в точке:приближ|совпад|точк|кривизн", "Инерциальная система:инерциал|исо;Свободное тело или нулевая сумма сил:свободн|не действ|отсутств|скомпенс|равнодейств.*нул|сумм.*нул|f=0;Постоянная векторная скорость:постоянн.*скорост|скорост.*(постоян|не меня|сохр)|равномер.*прямолин|прямолин.*равномер|v=const|без ускор", "Свободное тело без ускорения:без ускор|равномер|не ускор|перв.*ньютон;Неинерциальность:сил.*инерц|с ускор|враща", "Равнодействующая:сумм|равнодейств|результир|f=|=f|^сила$;Связь силы и ускорения:f=ma|ma=f|a=f/m|f=dp/dt|dp/dt=f|масс.{0,35}ускорен|ускорен.{0,35}масс|производн.*импульс", "Равны по модулю:равн|одинаков|f12=-f21;Противоположны:противополож|противодей|f12=-f21;Разные тела:разн.*тел|друг на друга|друг другу|двух тел|второе|f12=-f21", "Нулевая сумма внешних сил:замкнут|изолир|внешн.{0,35}(нул|отсутств|= 0)|нет внеш|не действ.*внеш|fвнеш=0;Суммарный импульс:импульс.*систем|сумм.*импульс|общ.*импульс|полный импульс;Постоянство:сохраня|постоян|не меня|не измен|const", "Производная импульса:dp/dt|скорост.*измен|производн|изменение импульса;Сумма внешних сил:внешн;Компенсация внутренних сил:внутрен.*(сокращ|компенс|не вли|нул|уравнов)", "Изменение массы:dm/dt|измен.*масс|отделен|истечен;Относительная скорость:относит|uотн|udm/dt", "Среднее с весами по массе:взвешен|средн.*масс|mir|miri|m1r1;Движение под действием внешних сил:внешн|внеш", "Работа как скалярное произведение:интеграл|скаляр|fdr|fscos|fдr;Мощность как скорость работы:da/dt|a/t|fv|работ.*(врем|секунд)|производн.*работ", "Изменение кинетической энергии:измен|приращ|разност|δk|δе|k2-k1;Работа всех сил:работ.*(всех|сумм|равнодейст)|сумм.*работ|равнодейств.*работ", "Энергия движения центра масс:центр.*масс|mvц2/2;Энергия относительно него:относит|внутрен|систем.*центр", "Работа:работ|циркуляц;Независимость от пути:не завис.*(пут|траектор)|только.*(конеч|начал)|замкнут.*нул", "Замкнутый контур или потенциал:замкнут|контур|потенциал|∇u;Нулевой интеграл или разность потенциалов:нул|=0|разност|a1=a2|u1-u2", "Изменение потенциальной энергии:разност|измен|δu|u2-u1|ub-ua;Минус работа силы:минус.*работ|противополож|=-a|a=-|отрицательн.*работ", "Консервативные:консерват|потенциал;Диссипативные:диссип|рассеи;Гироскопические:гироскоп|нулев.*работ", "Изменение механической энергии:измен|δ|разност;Работа диссипативных сил:диссип|трени|неконсерв", "Отрицательный знак:минус|отрицат|противополож|убыван|=-;Градиент потенциала:градиент|grad|∇|du/dx|∂u/∂x|производн", "Изолированная система:изолир|замкнут|внешн;Импульс:импульс;Полная энергия:полн.*энерг|общ.*энерг|энерг.*целом;Кинетическая может изменяться:кинетич.*(может|не всегда|не сохр|только|меня)|только.*упруг", "Момент силы:rxf|векторн.*сил;Момент импульса:rxp|векторн.*импульс;Связь с производной:dl/dt|производн.*момент", "Площадь за время:площад|ds/dt;Деление на удвоенную массу:l/2m|l/m/2|удвоенн.*масс", "Эллипс и фокус:эллип.*фокус|фокус.*эллип;Равные площади за равное время:площад|секториал;Квадрат периода и куб полуоси:t2.*a3|квадрат.*куб|куб.*квадрат", "Вдоль радиуса:радиус|к центр|через центр|радиальн;Сохранение момента:сохраня|постоян|не меня|не измен|l=const", "Отрицательная энергия и эллипс:эллип;Нулевая энергия и парабола:парабол;Положительная энергия и гипербола:гипербол;Условия по энергии:энерг|e<|e>", "Круговая орбита:кругов|окружн;Скорость √(GM/R):sqrtgm/r|sqrtgr|7[.,]9", "Уход на бесконечность:бесконеч|преодол|покин|уйти|убег;Скорость √(2GM/R):sqrt2gm/r|sqrt2gr|sqrt2v1|11[.,]2", "Расстояния между точками:расстояни.*точк|точк.*расстояни;Неизменность:не меня|не измен|постоян|неизмен|сохраня", "Квадрат расстояния до оси:r⊥2|r2|квадрат.*расстоян|расстоян.*квадрат;Сумма по массам:dm|mir|сумм|интеграл", "Проекция внешнего момента:внешн.*момент|момент.*внешн|mz|mвнеш;Равна нулю:нул|=0|отсутств", "Ось через центр масс:центр.*масс|iц|ic|i0;Параллельность:параллел;Добавка Md²:\\+m[dar]2|масс.*квадрат", "Матрица или тензор:матриц|тензор;Связь момента импульса с вращением:l=iω|l=iw|момент.*импульс.*углов|углов.*момент.*импульс", "Собственные направления или диагональный вид:собствен|диагонал;Тензор инерции:тензор", "Ось или прямая:прям|ось|лини;Мгновенно неподвижные точки:неподвиж|скорост.*нул|нулев.*скорост|покоя", "Быстрое вращение:быстр.*вращ|вращ.*быстр|больш.*момент.*импульс;Подвижная ось:ось.*(измен|меня|свобод|подвиж)|подвиж.*ос|свобод.*ос", "Момент сил:m=|момент.*сил;Векторное произведение:ωxl|wxl|векторн.*произвед|ωlsin|wlsin|m/lsin", "Вторая производная:x''|втор.*производн|d2x/dt2;Возвращающий член и знак:\\+[ωw]0?2x|=-[ωw]0?2x|плюс.*частот;Свободное движение:=0|нул|x''=-", "Синус или косинус с амплитудой:a(cos|sin)|амплитуд;Частота и время:[ωw]0?t|частот;Начальная фаза:фаз|φ|фи", "Линейная возвращающая сила:линейн|пропорц|f=-kx;Без затухания:без трен|нет трен|отсутств.*трен|без затух|нет сопротив|нет затух;Без внешнего возбуждения:внешн|вынужд|возбужден", "Уравнение движения:ньютон|уравн.*движ|сил.*ускор;Определение частоты по коэффициенту:коэффициент|стандарт|канонич|sqrtk/m|ω02=k/m", "Полная энергия:энерги|потенциал.*кинет|кинет.*потенциал;Сопоставление коэффициентов:коэффициент|производн|дифференц|sqrtb/a", "Твёрдое тело:тверд.*тел;Горизонтальная ось:горизонт|неподвиж.*ос;Уравнение моментов:mg[dl]sin|mg[dl]φ", "Равенство периодов:период|частот;Формула I/(md):i/m[dl]|i/\\(m[dl]\\)", "Оси x и v:скорост|x.*v|v.*x;Эллипс:эллип|окружн", "Упругая обратима:упруг.{0,45}(исчез|обратим|восстан|проход)|восстанавл;Пластическая оставляет остаток:пластич.{0,45}(остае|остат|необрат|не исчез|сохра|не восст)|остаточ", "Напряжение и деформация:σ|напряжен|sigma;Линейность и модуль Юнга:e[εe]|esilon|eepsilon|юнг|пропорционал", "Произведение напряжения на деформацию:σε|εσ|sigmaepsilon|eε2|σ2|напряжен.*деформац;Множитель ½:/2|0[.,]5|половин|1/2", "Минус отношение поперечной деформации к продольной:минус.*попереч.*продол|-[εe]поп|-.*попереч.*продол;Границы −1 и 1/2:-1.*(0[.,]5|1/2)", "Градиент давления:∇p|gradp|градиент.*давлен|dp/dz;Объёмная сила:ρ[fg]|rho[fg]|плотност.*сил|сил.*объем", "Упорядоченное движение:упорядоч|слоям|параллел|плавн;Хаотические пульсации:хаотич|пульсац|перемеш|вихр", "Массовый расход:ρvs|rhovs|массов.*расход|плотност.*скорост.*(сечен|площад);Постоянство:const|постоян|сохраня|не меня|неизмен", "Давление и кинетический член:p\\+(ρ|rho)v2/2|давлен.*кинет;Потенциальный член:\\+(ρ|rho)g[hz]|потенциал;Постоянство:const|постоян|сохраня", "Касательное напряжение:касательн.*напряж|напряж.*сдвиг|τ;Градиент скорости:градиент.*скорост|производн.*скорост|dvx?/dy", "Порядок расстояния в газе:3([.,][0-5])? *(нм|нанометр)|3([.,][0-5])?.{0,6}10-9", "Система в целом:систем|целом|газ.*цел;Отдельные частицы:частиц|молекул|микрообъект", "Давление:давлен|^p$|pv;Объём:объем|^v$|pv;Температура:температур|^t$|rt", "Микроскопическое движение:движен|кинетич;Взаимодействие частиц:взаимодейств|потенциальн;Частицы:молекул|атом|частиц|микро", "Изолированная система:изолир|замкнут;Самопроизвольное равновесие:равновес", "Тепловое равновесие:равновес|температур;Транзитивность:транзитив|треть|между собой|друг с другом|друг другу", "Пренебрежимо малый объём:точк|размер.*(пренебр|мал)|объем.*(пренебр|мал)|пренебр.*(объем|размер);Отсутствие взаимодействия вне столкновений:не взаимод|нет взаимод|взаимод.*только|только.*столк|взаимод.*пренебр|пренебр.*взаимод", "Число степеней свободы:i[nν]|i/2|степен.*свобод|[if]nk;Температурный множитель и половина:(rt|kt|kbt)/2|/2.*(rt|kt)|половин.*температур", "Теплота и изменение энергии:q|теплот;Работа газа с правильным знаком:q=δu\\+[aw]|δu=q-[aw]|q=du\\+[aw]|ду.*работ|идет.*(работ|энерг)|сумм.*работ", "Последовательность состояний:состоян|медлен|последоват|момент;Близость к равновесию:равновес", "Давление и степень объёма:pv[nk]|давлен.*объем.*степен;Постоянство:const|постоян|неизмен", "Изолированная система:изолир|замкнут;Энтропия не убывает:не (убыв|уменьш|снижа)|возраста.*(постоян|сохраня)|δs>=0|δs≥0", "Обратимая теплота:обр|rev;Деление на абсолютную температуру:/t|деленн.*температур|отношен.*температур", "Нагреватель:нагрев|горяч;Холодильник:холод;Рабочее тело:рабоч.*тел", "Работа за цикл или разность теплот:a/q1|w/q1|1-q2/q1|q1-q2|работ;Подведённая теплота:/q1|подвед|полученн", "Две изотермы:изотерм;Две обратимые адиабаты:адиабат|изоэнтроп", "Равный КПД обратимых машин:одинаков|равн|не завис;Предел для необратимых:необратим|не выше|не превыш|максимал|меньш", "Баланс энергии:du=|δu=|перв.*начал;Неравенство энтропии:ds≥|ds>=|ds>|неравенств|энтропи", "Тепловой член:tds;Минус работа:-pdv;Изменение числа частиц:μdn|mudn|фиксирован.*(частиц|состав)", "Энтальпия минус TS:u\\+pv-ts|h-ts|u-ts\\+pv;Переменные T, p, N:tpn|температур.*давлен.*(частиц|веществ)", "Интенсивные параметры:температур|давлен|^p$|^t$;Экстенсивные параметры:объем|энтропи|масс|^v$|^s$", "Производная G по N:∂g/∂n|dg/dn|производн.*гиббс|измен.*гиббс;Постоянные T и p:tp|температур.*давлен", "Равенство температур:температур|t1=t2;Равенство давлений:давлен|p1=p2;Равенство химических потенциалов:химич.*потенциал|μ1=μ2", "Лёд, вода и пар:лед.*(вод|жид).*пар|три фаз;Отрицательный наклон линии плавления:отрицательн.*наклон|наклон.*отрицательн|понижа.*плавлен;Тройная и критическая точки:тройн.*критич|критич.*тройн", "Критические температура, давление и объём:температур.*давлен.*объем|tкpк|tcpc;Исчезновение различия фаз:исчез|неразлич|различи|одинаков", "Размер молекул:размер|объем;Межмолекулярные силы:взаимодейств|притяж|отталкив", "Плато ниже критической температуры:плато|горизонтальн|постоянн.*давлен;Отсутствие плато выше критической температуры:выше.*(нет|отсутств|без|монотон)|нет.*выше", "Число микросостояний:(числ|количеств).*микросостоян;Одно макросостояние:макросостоян|макро.*параметр", "Постоянная Больцмана:k|больцман;Логарифм статистического веса:ln[ωw]|логарифм.*(вес|микросостоян)", "Экспоненциальное убывание:exp-|e-|экспоненц.*(убыв|уменьш);Показатель mgh/(kT):mgh/k|mgh/rt", "Нормировка в трёх измерениях:3/2|1[.,]5;Экспонента квадрата скорости:exp-.*v2|e-.*v2|гаусс", "Множитель площади сферы:4(π|pi)v2|сферическ;Экспоненциальный множитель:exp-.*v2|e-.*v2;Форма кривой:максимум|пик|спад|возраст", "Эффективная площадь:площад|π.*2;Вероятность или условие столкновения:вероятност|столкнов", "Хаотическое движение:хаотич|теплов|беспорядоч;Обмен при столкновениях:столкн|соудар|обмен", "Направление против градиента:-d|против|меньш|убыван;Градиент концентрации:∇[nc]|grad[nc]|градиент.*концентр|d[nc]/dx", "Длина пробега и средняя скорость:λv|lv|lambda.*v|пробег.*скорост|скорост.*пробег;Коэффициент 1/3:/3|треть|три", "Производная во времени:∂[nc]/∂t|d[nc]/dt|производн.*времен;Лапласиан с положительным D:=d(∇2|δ|d2|∂2)|лаплас;Гауссово решение:гаусс|нормальн.*распредел|exp-", "Средний квадрат смещения:средн.*квадрат|δx2|δr2|x2|r2;Размерность и множитель:2dt|6dt|2ddt|удвоенн.*диффуз", "Тепловой множитель:k[bбᵦ]?t;Сопротивление Стокса в знаменателе:/6(π|pi)(η|eta|n)r"].map(line=>line.split(';').map(item=>{
+ const [label,pattern]=item.split(':')
+ return [label,new RegExp(pattern,'u')]
+}))
+const clean=s=>s.toLowerCase().replaceAll('ё','е').replace(/[−–—⁻]/g,'-').replace(/″/g,"''").replace(/′/g,"'").replace(/√/g,'sqrt').replace(/[⁄ᐟ]/g,'/').normalize('NFKC').replace(/[⃗]/g,'').trim()
+const compact=s=>clean(s).replace(/omega/g,'ω').replace(/delta/g,'δ').replace(/rho/g,'ρ').replace(/phi/g,'φ').replace(/×/g,'x').replace(/[\s·⋅*^_(){}⟨⟩\[\]]/g,'').replace(/[.,!?]+$/,'')
+// Sparse character n-grams with corpus IDF. Compare each submission only with examples for this question.
+function grams(text){
+ const out=new Set()
+ for(const word of clean(text).split(/[^a-zа-яα-ω0-9]+/u)){
+  if(!word)continue
+  const w=' '+word+' '
+  for(let k=0;k<w.length-2;k++)out.add(w.slice(k,k+3))
+ }
+ return out
+}
+let weights
+function neighbors(i,s){
+ if(!weights){
+  weights=new Map()
+  for(const row of bank)for(const sample of row.slice(2)){
+   for(const g of grams(sample))weights.set(g,(weights.get(g)||0)+1)
+  }
+ }
+ const a=grams(s)
+ function sim(b){
+  let x=0,y=0,z=0
+  for(const g of new Set([...a,...b])){
+   const w=(1+Math.log((bank.length*4+1)/(1+(weights.get(g)||0))))**2
+   if(a.has(g))x+=w
+   if(b.has(g))y+=w
+   if(a.has(g)&&b.has(g))z+=w
+  }
+  return z/(Math.sqrt(x*y)||1)
+ }
+ return bank[i].slice(2).map(t=>sim(grams(t)))
+}
+const pitfalls={
+ 11:[/по радиус|к центру/,'Скорость направлена по касательной. К центру кривизны направлено нормальное ускорение.'],
+ 13:[/нормальн.{0,32}(меняет|изменяет) модул|тангенц.{0,40}меняет направлен/,'Проверь, какое ускорение меняет направление скорости, а какое - модуль.'],
+ 16:[/обязано останов|должно останов/,'Без результирующей силы тело может продолжать движение.'],
+ 18:[/f=mv$|f=m\/a|f=-ma|a=m\/f|f=ma2|f=m\+a/,'Для постоянной массы сила равна произведению массы на ускорение.'],
+ 19:[/к одному|на одно (и то же )?тело|сонаправ|одинаково направ|не равны|не противополож/,'Силы равны по модулю, противоположно направлены и действуют на разные тела.'],
+ 20:[/не сохраня|не постоян|непостоян|неизолирован|незамкнут/,'При нулевой сумме внешних сил суммарный импульс сохраняется.'],
+ 27:[/^(?!.*не зависит)(?:.* )?зависит от (пут|траектор)/,'Для консервативной силы важны только начальная и конечная точки.'],
+ 32:[/f=\+?(grad|∇|du|∂u)|положительн.*градиент/,'Сила направлена против градиента потенциальной энергии. Проверь минус.'],
+ 33:[/кинетич.{0,18}всегда сохраня|всегда сохраня.{0,18}кинетич/,'Кинетическая энергия сохраняется при упругом ударе.'],
+ 41:[/расстоян.{0,32}могут меня|меняются со временем/,'В модели твёрдого тела расстояния постоянны.'],
+ 50:[/x''-[ωw]0?2x|x''=[ωw]0?2x/,'Ускорение должно возвращать тело к равновесию. Проверь знак.'],
+ 75:[/q=δu-[aw]|δu=q\+[aw]/,'Уточни знак работы. В этом курсе A обозначает работу газа.'],
+ 78:[/энтропия (всегда )?(убывает|уменьшается|снижается)|δs<0/,'В изолированной системе энтропия не может убывать.'],
+ 101:[/j=\+?d(grad|∇|dn|dc)/,'Поток направлен в сторону уменьшения концентрации. Проверь минус.'],
+ 104:[/x2=6dt|r2=2dt.*трехмер/,'Вдоль одной оси множитель 2, в трёх измерениях для полного смещения - 6.']
+}
+function evaluateAnswer(i,input){
+ const q=bank[i],s=clean(input),c=compact(s),words=s.split(/[^a-zа-яα-ω0-9]+/u).filter(Boolean)
+ const exact=t=>clean(t).replace(/[.?!]+$/,'').replace(/\s+/g,'')===s.replace(/[.?!]+$/,'').replace(/\s+/g,'')
+ const full=exact(q[2])||exact(q[2]+' '+q[5])
+ const [yes,no1,no2,extra]=neighbors(i,s)
+ const knownBad=exact(q[3])||exact(q[4])
+ const guard=pitfalls[i+1]
+ let error=''
+ if(!full){
+  if(guard&&(guard[0].test(s)||guard[0].test(c)))error=guard[1]
+  else if(knownBad)error='Эта формулировка совпадает с ошибочным вариантом. Сверь её с разбором.'
+  else if(!/не зависит/.test(s)&&Math.max(no1,no2)>.68&&Math.max(no1,no2)>Math.max(yes,extra)+.14)error='Ответ похож на типичную ошибку. Сверь формулировку с образцом.'
+ }
+ const hit=[],missing=[]
+ for(const [label,re] of criteria[i]){
+  const found=re.test(s)||re.test(c)||words.some(w=>re.test(w))
+  ;(found?hit:missing).push(label)
+ }
+ const draw=[56,89,92,97].includes(i)
+ const unsure=/(^|\s)(не|нет|никогда|только|всегда|любой|любых)\s/.test(s)&&![20,27,41,78].includes(i+1)
+ const formula=/[=≈]/.test(s)
+ const familiar=compact(q[2].split(/, | при | для | в инерциальной/)[0])===c
+ const trusted={18:/^(f=ma|ma=f|a=f\/m|f=dp\/dt|dp\/dt=f)$/,32:/^f=-(grad|∇|du\/dx|∂u\/∂x)u?$/,50:/^x''\+[ωw]0?2x=0$/,75:/^(q=δu\+[aw]|δu=q-[aw])$/,101:/^j=-d(grad|∇)[nc]$/}
+ const safeFormula=trusted[i+1]?.test(c)||(!trusted[i+1]&&familiar&&!/[()]/.test(q[2]))
+ if(!full&&!error&&s.includes('=')&&q[2].includes('=')&&c.replace('=-','=')===compact(q[2]).replace('=-','=')&&c.includes('=-')!==compact(q[2]).includes('=-'))error='Проверь знак после равенства.'
+ let status=error?'error':draw?'draw':full?'match':!hit.length?'unknown':missing.length?'partial':unsure||formula&&!safeFormula?'review':'match'
+ if(exact(q[1])||!s||/^(я )?не (знаю|помню)/.test(s))status='unknown'
+ if(full&&!draw){hit.splice(0,hit.length,'Совпадение с образцом');missing.length=0}
+ return {status,error,hit,missing}
+}
+function oralForm(i){
+ return `<div id=oralForm><label for=answer><b>Твой ответ</b></label><textarea id=answer maxlength="1800" rows="4" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Напиши своими словами или введи формулу…"></textarea>
+ <div class="muted help">Можно писать sqrt, ^2, omega, delta. ${[56,89,92,97].includes(i)?'График нарисуй на бумаге и опиши его здесь.':''}</div>
+ <div class=row><button class=cta onclick="review()">Проверить ответ</button><button class=plain onclick="review(true)">Показать ответ</button></div>
+ <p class="muted privacy">Проверка на устройстве · Ответ не отправляется на сервер</p></div>`
+}
+function review(skip=false){
+ if(locked)return
+ const a=document.querySelector('#answer'),f=document.querySelector('#feedback'),i=queue[pos]
+ if(!skip&&!a.value.trim()){a.setCustomValidity('Сначала напиши свой ответ');a.reportValidity();a.oninput=()=>a.setCustomValidity('');return}
+ let result=''
+ if(!skip){
+  const {status,error,hit,missing}=evaluateAnswer(i,a.value)
+  const titles={match:'Похоже, верно',partial:'Есть часть ответа',error:'Проверь ошибку',unknown:'Не удалось оценить',draw:'Сверь рисунок с образцом',review:'Нужна самопроверка'}
+  const list=(title,a)=>a.length?`<h4>${title}</h4><ul>${a.map(x=>'<li>'+x+'</li>').join('')}</ul>`:''
+  result=`<div class="verdict ${status}"><h3>${titles[status]}</h3>${error?'<p>'+error+'</p>':''}
+   ${status==='unknown'?'<p>Попробуй уточнить ответ или проверь его по образцу.</p>':list('Упомянуто',hit)+list('Что стоит добавить или уточнить',missing)}
+   ${status==='review'?'<p>Сравни знаки, условия и смысл фразы с образцом.</p>':''}
+   ${status==='draw'?'<p>Проверяю только текст. Сравни оси, подписи и форму кривой самостоятельно.</p>':''}
+   <p class=muted>Оценка приблизительная. Совпадение терминов не гарантирует правильность ответа.</p></div>`
+ }
+ a.blur();a.readOnly=true
+ document.querySelector('#oralForm .row').hidden=true
+ f.innerHTML=result+`<details ${skip?'open':''}><summary>Образец и объяснение</summary><div class=note>${solution(i)}</div></details><button class=plain onclick="retryOral()">← Исправить ответ</button>
+ <p class=muted>Как записать результат в прогресс?</p><div class=row><button onclick="check(0)">Нужно повторить</button><button class=dark onclick="check(2)">Зачесть ответ</button></div>`
+ f.scrollIntoView({block:'nearest'})
+}
+function retryOral(){
+ document.querySelector('#feedback').innerHTML=''
+ document.querySelector('#oralForm .row').hidden=false
+ const a=document.querySelector('#answer');a.readOnly=false;a.focus()
+}
 function mark(i,ok){
  let r=rec(i),d=day(),level=ok?Math.min(4,(r?.level||0)+(r?.last===d&&r.level?0:1)):0
  state.records[i]={level,first:r?.first??d,last:d,due:d+[1,1,3,7,14][level]};save()
@@ -82,7 +197,7 @@ function check(j,guess=false){
  mark(i,ok)
  document.querySelectorAll('.choice').forEach((b,k)=>{b.disabled=true;if(order[k]===2)b.classList.add('yes');else if(order[k]===j)b.classList.add('no')})
  let f=document.querySelector('#feedback')
- f.innerHTML=`<div class=note><h3>${ok?'Верно!':'Вернёмся к этому вопросу'}</h3><p>${solution(i).replace('<p>','</p><p>')}</div><div class=line>${ok&&!oral?'<button class=plain onclick="check(0,true)">Угадал · в ошибки</button>':'<small>Ответ сохранён</small>'}<button class=cta onclick="pos++;ask()">${pos+1===queue.length?'Итоги':'Дальше'} →</button></div>`
+ f.innerHTML=`<div class=note><h3>${ok?(oral?'Ответ зачтён':'Верно!'):'Вернёмся к этому вопросу'}</h3><p>${solution(i).replace('<p>','</p><p>')}</div><div class=line>${ok&&!oral?'<button class=plain onclick="check(0,true)">Угадал · в ошибки</button>':'<small>Ответ сохранён</small>'}<button class=cta onclick="pos++;ask()">${pos+1===queue.length?'Итоги':'Дальше'} →</button></div>`
  f.scrollIntoView({block:'nearest'})
 }
 home()
